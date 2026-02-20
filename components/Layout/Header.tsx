@@ -73,11 +73,13 @@ const Header: React.FC = () => {
       {/* Branding Area */}
       <div className="bg-white py-4 md:py-8 transition-all duration-300 hidden lg:block">
         <div className="container mx-auto px-6 flex justify-center lg:justify-between items-center relative">
-            <Link to="/Index" className="block">
+            <Link to="/" className="block">
                 <img 
                     src="https://gulfconstructiononline.com/Content/img/gclogo_1.png" 
                     alt="Gulf Construction" 
-                    className="h-10 md:h-16 lg:h-20 transition-all duration-500" 
+                    className="h-10 md:h-16 lg:h-20 transition-all duration-500 w-auto"
+                    width="300"
+                    height="80" 
                 />
             </Link>
             <div className="hidden lg:block">
@@ -104,7 +106,7 @@ const Header: React.FC = () => {
                         >
                             <Menu size={24} />
                         </button>
-                        <Link to="/Index" className="block bg-white px-2 py-1 rounded-sm">
+                        <Link to="/" className="block bg-white px-2 py-1 rounded-sm">
                             <img 
                                 src="https://gulfconstructiononline.com/Content/img/gclogo_1.png" 
                                 alt="Gulf Construction" 

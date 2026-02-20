@@ -20,12 +20,16 @@ const HeroSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-1 lg:gap-1">
           
           {/* Main Hero Article */}
-          <FadeIn className="lg:col-span-8 relative group cursor-pointer overflow-hidden bg-slate-900 min-h-[400px] lg:min-h-[500px]" duration={0.8}>
+          <div className="lg:col-span-8 relative group cursor-pointer overflow-hidden bg-slate-900 min-h-[400px] lg:min-h-[500px]">
             <motion.div style={{ y }} className="absolute inset-0 w-full h-full">
               <img 
                 src={mainArticle.imageUrl.includes('gclogo') ? 'https://picsum.photos/seed/construction_hero/1200/800' : mainArticle.imageUrl} 
                 alt={mainArticle.title} 
                 className="w-full h-full object-cover opacity-60 transition-all duration-700 group-hover:scale-110 group-hover:opacity-80"
+                loading="eager"
+                fetchPriority="high"
+                width="800"
+                height="500"
               />
             </motion.div>
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent pointer-events-none"></div>
@@ -42,7 +46,7 @@ const HeroSection: React.FC = () => {
                 <span>{mainArticle.date}</span>
               </div>
             </div>
-          </FadeIn>
+          </div>
 
           {/* Side Articles Grid */}
           <div className="lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-1">

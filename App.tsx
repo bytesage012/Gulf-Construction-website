@@ -26,8 +26,7 @@ const App: React.FC = () => {
       <main className="flex-grow">
         <Suspense fallback={<Loading />}>
           <Routes>
-            <Route path="/" element={<Navigate to="/Index" replace />} />
-            <Route path="/Index" element={<HomePage />} />
+            <Route path="/" element={<HomePage />} />
             <Route path="/VideoSection" element={<VideosPage />} />
             <Route path="/SectionEssentials/Tech Talks" element={<TechTalksPage />} />
             <Route path="/Contact" element={<ContactPage />} />
@@ -36,7 +35,7 @@ const App: React.FC = () => {
             <Route path="/Archives" element={<PdfArchivePage />} />
             <Route path="/DigitalArchives" element={<DigitalArchivePage />} />
             {/* Catch-all route for 404s or undefined paths */}
-            <Route path="*" element={<Navigate to="/Index" replace />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Suspense>
       </main>

@@ -7,11 +7,11 @@ const FeaturedSection: React.FC = () => {
   return (
     <section id="features" className="py-16 bg-white">
       <div className="container mx-auto px-6">
-        <FadeIn className="flex flex-col md:flex-row justify-between items-end mb-10 border-b-2 border-gc-red pb-4">
+        <div className="flex flex-col md:flex-row justify-between items-end mb-10 border-b-2 border-gc-red pb-4">
           <div>
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900">February Special Features</h2>
           </div>
-        </FadeIn>
+        </div>
 
         <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
           {FEATURED_ARTICLES.map((feature) => (
