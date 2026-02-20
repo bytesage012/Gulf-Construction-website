@@ -1,12 +1,13 @@
 import React from 'react';
 import { BookOpen, Facebook, Twitter, Linkedin, Youtube, Download } from 'lucide-react';
 import { MOST_READ, REVIEW_ISSUES } from './constants';
+import FadeIn from '../Animations/FadeIn';
 
 const DigitalEditionSidebar: React.FC = () => {
   return (
     <div className="space-y-8 lg:sticky lg:top-24">
         {/* Digital Edition Widget */}
-        <div className="bg-white border border-gray-200 p-0 rounded-sm shadow-sm border-t-4 border-t-gc-red overflow-hidden group">
+        <FadeIn className="bg-white border border-gray-200 p-0 rounded-sm shadow-sm border-t-4 border-t-gc-red overflow-hidden group" delay={0.1}>
             <div className="p-5 border-b border-gray-100">
                 <h3 className="text-sm font-bold uppercase tracking-widest text-slate-900">
                     Digital Edition
@@ -27,10 +28,10 @@ const DigitalEditionSidebar: React.FC = () => {
                     <BookOpen size={16} /> Read Flipbook
                 </a>
             </div>
-        </div>
+        </FadeIn>
 
         {/* Reviews / Archives Widget - Improved Visuals */}
-        <div className="bg-white border border-gray-200 p-5 rounded-sm shadow-sm border-t-4 border-t-slate-800">
+        <FadeIn className="bg-white border border-gray-200 p-5 rounded-sm shadow-sm border-t-4 border-t-slate-800" delay={0.2}>
              <h3 className="text-sm font-bold uppercase tracking-widest text-slate-900 border-b border-gray-100 pb-3 mb-4 flex items-center justify-between">
                 <span>PDF Archives</span>
                 <Download size={14} className="text-slate-400"/>
@@ -49,10 +50,10 @@ const DigitalEditionSidebar: React.FC = () => {
                 ))}
             </div>
             <a href="/Archives" className="block mt-4 text-center text-xs font-bold text-gc-red hover:underline">View All Archives</a>
-        </div>
+        </FadeIn>
 
         {/* Most Read Widget - Improved Typography */}
-        <div className="bg-white border border-gray-200 p-5 rounded-sm shadow-sm">
+        <FadeIn className="bg-white border border-gray-200 p-5 rounded-sm shadow-sm" delay={0.3}>
             <h3 className="text-sm font-bold uppercase tracking-widest text-slate-900 border-b border-gray-100 pb-3 mb-4">
                 Trending Now
             </h3>
@@ -71,10 +72,10 @@ const DigitalEditionSidebar: React.FC = () => {
                     </article>
                 ))}
             </div>
-        </div>
+        </FadeIn>
 
         {/* Social Widget - Grid Layout */}
-        <div className="bg-white border border-gray-200 p-5 rounded-sm shadow-sm">
+        <FadeIn className="bg-white border border-gray-200 p-5 rounded-sm shadow-sm" delay={0.4}>
              <h3 className="text-sm font-bold uppercase tracking-widest text-slate-900 border-b border-gray-100 pb-3 mb-4">
                 Follow Us
             </h3>
@@ -96,7 +97,7 @@ const DigitalEditionSidebar: React.FC = () => {
                     <span className="text-[10px] font-bold uppercase">YouTube</span>
                 </a>
             </div>
-        </div>
+        </FadeIn>
     </div>
   );
 };

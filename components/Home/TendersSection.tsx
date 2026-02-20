@@ -1,12 +1,13 @@
 import React from 'react';
 import { TENDERS } from './constants';
 import { FileText, Clock, ArrowRight, Briefcase } from 'lucide-react';
+import FadeIn from '../Animations/FadeIn';
 
 const TendersSection: React.FC = () => {
   return (
     <section id="tenders" className="py-16 bg-white border-t border-gray-200">
       <div className="container mx-auto px-6">
-        <div className="flex items-center gap-4 mb-10">
+        <FadeIn className="flex items-center gap-4 mb-10">
           <div className="p-3 bg-gc-red text-white rounded-sm">
              <Briefcase size={24} />
           </div>
@@ -14,9 +15,9 @@ const TendersSection: React.FC = () => {
             <h2 className="text-2xl font-serif font-bold text-slate-900">Latest Tenders</h2>
             <p className="text-slate-500 text-sm">Exclusive opportunities from across the GCC</p>
           </div>
-        </div>
+        </FadeIn>
 
-        <div className="bg-white border border-gray-100 shadow-sm rounded-sm overflow-hidden">
+        <FadeIn delay={0.2} className="bg-white border border-gray-100 shadow-sm rounded-sm overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">
               <thead className="bg-slate-900 text-white text-xs uppercase tracking-wider">
@@ -64,7 +65,7 @@ const TendersSection: React.FC = () => {
                View All 142 Active Tenders <ArrowRight size={16} />
              </a>
           </div>
-        </div>
+        </FadeIn>
       </div>
     </section>
   );

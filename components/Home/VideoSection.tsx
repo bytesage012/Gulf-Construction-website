@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { VIDEOS } from './constants';
 import { Play } from 'lucide-react';
+import FadeIn from '../Animations/FadeIn';
 
 const VideoSection: React.FC = () => {
   const [activeVideo, setActiveVideo] = useState(VIDEOS[0]);
@@ -8,14 +9,16 @@ const VideoSection: React.FC = () => {
   return (
     <section id="videos" className="py-16 bg-white border-t border-gray-100">
       <div className="container mx-auto px-6">
-        <div className="flex items-center gap-4 mb-8">
-          <h2 className="text-2xl font-serif font-bold text-slate-900 uppercase tracking-widest border-l-4 border-gc-red pl-4">Videos</h2>
-          <div className="h-px bg-gray-200 flex-1"></div>
-        </div>
+        <FadeIn direction="up">
+          <div className="flex items-center gap-4 mb-8">
+            <h2 className="text-2xl font-serif font-bold text-slate-900 uppercase tracking-widest border-l-4 border-gc-red pl-4">Videos</h2>
+            <div className="h-px bg-gray-200 flex-1"></div>
+          </div>
+        </FadeIn>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Main Player */}
-          <div className="lg:col-span-8">
+          <FadeIn className="lg:col-span-8" delay={0.2}>
             <div className="relative aspect-video w-full bg-black rounded-sm overflow-hidden shadow-lg border border-gray-200">
                 <iframe 
                     src={`${activeVideo.embedUrl}?autoplay=0`}
@@ -26,10 +29,10 @@ const VideoSection: React.FC = () => {
                 ></iframe>
             </div>
             <h3 className="mt-4 text-xl font-serif font-bold text-slate-900 leading-tight">{activeVideo.title}</h3>
-          </div>
+          </FadeIn>
 
           {/* Playlist */}
-          <div className="lg:col-span-4 flex flex-col gap-4 h-[500px] overflow-y-auto pr-2">
+          <FadeIn className="lg:col-span-4 flex flex-col gap-4 h-[500px] overflow-y-auto pr-2" delay={0.4} direction="left">
             {VIDEOS.map((video) => (
               <div 
                 key={video.id} 
@@ -52,7 +55,7 @@ const VideoSection: React.FC = () => {
                 </div>
               </div>
             ))}
-          </div>
+          </FadeIn>
         </div>
       </div>
     </section>

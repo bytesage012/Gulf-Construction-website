@@ -1,19 +1,21 @@
 import React from 'react';
 import { FEATURED_ARTICLES } from './constants';
+import FadeIn from '../Animations/FadeIn';
+import StaggerContainer, { StaggerItem } from '../Animations/StaggerContainer';
 
 const FeaturedSection: React.FC = () => {
   return (
     <section id="features" className="py-16 bg-white">
       <div className="container mx-auto px-6">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-10 border-b-2 border-gc-red pb-4">
+        <FadeIn className="flex flex-col md:flex-row justify-between items-end mb-10 border-b-2 border-gc-red pb-4">
           <div>
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900">February Special Features</h2>
           </div>
-        </div>
+        </FadeIn>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+        <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
           {FEATURED_ARTICLES.map((feature) => (
-            <article key={feature.id} className="group flex flex-col h-full cursor-pointer">
+            <StaggerItem key={feature.id} className="group flex flex-col h-full cursor-pointer">
               <div className="relative overflow-hidden aspect-[16/10] w-full mb-4 rounded-sm">
                 <img 
                   src={feature.imageUrl} 
@@ -37,9 +39,9 @@ const FeaturedSection: React.FC = () => {
                   {feature.excerpt}
                 </p>
               </div>
-            </article>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerContainer>
       </div>
     </section>
   );

@@ -4,6 +4,8 @@ import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import Loading from './components/Loading';
+import ScrollProgress from './components/Layout/ScrollProgress';
+import ScrollToTopButton from './components/Layout/ScrollToTopButton';
 
 // Lazy Import Pages
 const HomePage = lazy(() => import('./components/Pages/HomePage'));
@@ -17,7 +19,8 @@ const DigitalArchivePage = lazy(() => import('./components/Pages/DigitalArchiveP
 
 const App: React.FC = () => {
   return (
-    <div className="min-h-screen flex flex-col font-sans bg-white">
+    <div className="min-h-screen flex flex-col font-sans bg-white overflow-x-hidden">
+      <ScrollProgress />
       <ScrollToTop />
       <Header />
       <main className="flex-grow">
@@ -37,6 +40,7 @@ const App: React.FC = () => {
           </Routes>
         </Suspense>
       </main>
+      <ScrollToTopButton />
       <Footer />
     </div>
   );

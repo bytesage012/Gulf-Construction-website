@@ -71,7 +71,7 @@ const Header: React.FC = () => {
       </div>
 
       {/* Branding Area */}
-      <div className="bg-white py-4 md:py-8 transition-all duration-300">
+      <div className="bg-white py-4 md:py-8 transition-all duration-300 hidden lg:block">
         <div className="container mx-auto px-6 flex justify-center lg:justify-between items-center relative">
             <Link to="/Index" className="block">
                 <img 
@@ -95,7 +95,7 @@ const Header: React.FC = () => {
             <div className="container mx-auto px-4 md:px-6">
                 <div className="flex justify-between items-center h-14 md:h-12">
                     
-                    {/* Mobile: Menu Toggle & Title */}
+                    {/* Mobile: Menu Toggle & Logo */}
                     <div className="flex lg:hidden items-center gap-4">
                         <button 
                             onClick={() => setIsMobileMenuOpen(true)}
@@ -104,7 +104,13 @@ const Header: React.FC = () => {
                         >
                             <Menu size={24} />
                         </button>
-                        <span className="font-serif font-bold text-lg tracking-wide">GULF CONSTRUCTION</span>
+                        <Link to="/Index" className="block bg-white px-2 py-1 rounded-sm">
+                            <img 
+                                src="https://gulfconstructiononline.com/Content/img/gclogo_1.png" 
+                                alt="Gulf Construction" 
+                                className="h-6" 
+                            />
+                        </Link>
                     </div>
 
                      {/* Desktop Navigation */}

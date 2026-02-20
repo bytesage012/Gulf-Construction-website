@@ -1,12 +1,14 @@
 import React from 'react';
 import { PROJECTS } from './constants';
 import { MapPin, Calendar, ArrowRight } from 'lucide-react';
+import FadeIn from '../Animations/FadeIn';
+import StaggerContainer, { StaggerItem } from '../Animations/StaggerContainer';
 
 const ProjectsSection: React.FC = () => {
   return (
     <section id="projects" className="py-20 bg-slate-900 text-white border-t-4 border-gc-red">
       <div className="container mx-auto px-6">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-12">
+        <FadeIn className="flex flex-col md:flex-row justify-between items-end mb-12">
           <div>
             <h4 className="text-gc-red font-bold uppercase tracking-widest text-xs mb-2">Portfolio</h4>
             <h2 className="text-3xl md:text-4xl font-serif font-bold">Major Regional Projects</h2>
@@ -14,11 +16,11 @@ const ProjectsSection: React.FC = () => {
           <a href="#" className="hidden md:flex items-center gap-2 text-sm font-semibold text-slate-400 hover:text-white transition-colors mb-1">
             View Project Map <ArrowRight size={16} />
           </a>
-        </div>
+        </FadeIn>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {PROJECTS.map((project) => (
-            <div key={project.id} className="group relative h-[400px] overflow-hidden rounded-sm cursor-pointer border border-slate-700">
+            <StaggerItem key={project.id} className="group relative h-[400px] overflow-hidden rounded-sm cursor-pointer border border-slate-700">
               <img 
                 src={project.imageUrl} 
                 alt={project.title} 
@@ -50,9 +52,9 @@ const ProjectsSection: React.FC = () => {
                   </span>
                 </div>
               </div>
-            </div>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerContainer>
       </div>
     </section>
   );

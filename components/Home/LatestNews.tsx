@@ -1,6 +1,8 @@
 import React from 'react';
 import { TRADE_NEWS } from './constants';
 import DigitalEditionSidebar from '../Sidebar/DigitalEditionSidebar';
+import FadeIn from '../Animations/FadeIn';
+import StaggerContainer, { StaggerItem } from '../Animations/StaggerContainer';
 
 const LatestNews: React.FC = () => {
   return (
@@ -10,14 +12,16 @@ const LatestNews: React.FC = () => {
           
           {/* Main News Feed */}
           <div className="lg:col-span-8">
-            <div className="flex items-center justify-between mb-8">
-              <h2 className="text-2xl font-serif font-bold text-slate-900 uppercase tracking-widest border-l-4 border-gc-red pl-4">GC TRADE News</h2>
-              <div className="h-px bg-gray-200 flex-1 ml-6"></div>
-            </div>
+            <FadeIn direction="up">
+              <div className="flex items-center justify-between mb-8">
+                <h2 className="text-2xl font-serif font-bold text-slate-900 uppercase tracking-widest border-l-4 border-gc-red pl-4">GC TRADE News</h2>
+                <div className="h-px bg-gray-200 flex-1 ml-6"></div>
+              </div>
+            </FadeIn>
 
-            <div className="grid grid-cols-1 gap-8">
+            <StaggerContainer className="grid grid-cols-1 gap-8">
               {TRADE_NEWS.map((news) => (
-                <article key={news.id} className="group bg-white p-6 border border-gray-100 shadow-sm flex flex-col md:flex-row gap-6 items-start hover:shadow-md transition-shadow hover:border-gc-red/30">
+                <StaggerItem key={news.id} className="group bg-white p-6 border border-gray-100 shadow-sm flex flex-col md:flex-row gap-6 items-start hover:shadow-md transition-shadow hover:border-gc-red/30">
                   <div className="w-full md:w-48 aspect-square bg-gray-100 overflow-hidden rounded-sm flex-shrink-0">
                     <img 
                       src={news.imageUrl} 
@@ -41,9 +45,9 @@ const LatestNews: React.FC = () => {
                       {news.excerpt}
                     </p>
                   </div>
-                </article>
+                </StaggerItem>
               ))}
-            </div>
+            </StaggerContainer>
 
             <div className="mt-10 text-center">
               <button className="px-8 py-3 bg-white border border-slate-300 text-slate-900 font-bold uppercase tracking-widest text-xs hover:bg-gc-red hover:text-white hover:border-gc-red transition-colors">
