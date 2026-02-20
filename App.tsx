@@ -16,6 +16,7 @@ const NewsletterPage = lazy(() => import('./components/Pages/NewsletterPage'));
 const DigitalSubscriptionPage = lazy(() => import('./components/Pages/DigitalSubscriptionPage'));
 const PdfArchivePage = lazy(() => import('./components/Pages/PdfArchivePage'));
 const DigitalArchivePage = lazy(() => import('./components/Pages/DigitalArchivePage'));
+const CaseStudyPage = lazy(() => import('./components/Pages/CaseStudyPage'));
 
 const App: React.FC = () => {
   return (
@@ -34,6 +35,7 @@ const App: React.FC = () => {
             <Route path="/Digitalsubscription" element={<DigitalSubscriptionPage />} />
             <Route path="/Archives" element={<PdfArchivePage />} />
             <Route path="/DigitalArchives" element={<DigitalArchivePage />} />
+            <Route path="/case-study" element={<CaseStudyPage />} />
             {/* Catch-all route for 404s or undefined paths */}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

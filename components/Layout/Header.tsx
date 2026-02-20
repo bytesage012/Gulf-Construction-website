@@ -57,10 +57,10 @@ const Header: React.FC = () => {
             </div>
             <div className="flex items-center gap-4">
                 <div className="flex gap-3 border-r border-gray-300 pr-4">
-                    <a href="https://web.facebook.com/GulfConstructionOnline/" target="_blank" rel="noopener noreferrer" className="hover:text-gc-red transition-colors"><Facebook size={14} /></a>
-                    <a href="https://twitter.com/gulf_const" target="_blank" rel="noopener noreferrer" className="hover:text-gc-red transition-colors"><Twitter size={14} /></a>
-                    <a href="https://www.linkedin.com/showcase/gulf-construction-magazine/" target="_blank" rel="noopener noreferrer" className="hover:text-gc-red transition-colors"><Linkedin size={14} /></a>
-                    <a href="https://www.youtube.com/channel/UCbZv4-uRnZvdRgRsRjBl2RQ" target="_blank" rel="noopener noreferrer" className="hover:text-gc-red transition-colors"><Youtube size={14} /></a>
+                    <a href="https://web.facebook.com/GulfConstructionOnline/" aria-label="Facebook" target="_blank" rel="noopener noreferrer" className="hover:text-gc-red transition-colors"><Facebook size={14} /></a>
+                    <a href="https://twitter.com/gulf_const" aria-label="Twitter" target="_blank" rel="noopener noreferrer" className="hover:text-gc-red transition-colors"><Twitter size={14} /></a>
+                    <a href="https://www.linkedin.com/showcase/gulf-construction-magazine/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer" className="hover:text-gc-red transition-colors"><Linkedin size={14} /></a>
+                    <a href="https://www.youtube.com/channel/UCbZv4-uRnZvdRgRsRjBl2RQ" aria-label="YouTube" target="_blank" rel="noopener noreferrer" className="hover:text-gc-red transition-colors"><Youtube size={14} /></a>
                 </div>
                 <Link to="/Login" className="hover:text-gc-red flex items-center gap-1 font-bold text-slate-800 uppercase tracking-wider text-[10px]">
                    <User size={12} /> Sign In
@@ -339,10 +339,10 @@ const Header: React.FC = () => {
                     <User size={16} /> Sign In
                 </Link>
                 <div className="flex gap-6 justify-center text-slate-400">
-                    <a href="#" className="hover:text-gc-red transition-colors"><Facebook size={20} /></a>
-                    <a href="#" className="hover:text-gc-red transition-colors"><Twitter size={20} /></a>
-                    <a href="#" className="hover:text-gc-red transition-colors"><Linkedin size={20} /></a>
-                    <a href="#" className="hover:text-gc-red transition-colors"><Youtube size={20} /></a>
+                    <a href="#" aria-label="Facebook" className="hover:text-gc-red transition-colors"><Facebook size={20} /></a>
+                    <a href="#" aria-label="Twitter" className="hover:text-gc-red transition-colors"><Twitter size={20} /></a>
+                    <a href="#" aria-label="LinkedIn" className="hover:text-gc-red transition-colors"><Linkedin size={20} /></a>
+                    <a href="#" aria-label="YouTube" className="hover:text-gc-red transition-colors"><Youtube size={20} /></a>
                 </div>
             </div>
         </div>

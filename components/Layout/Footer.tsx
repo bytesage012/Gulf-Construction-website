@@ -22,10 +22,10 @@ const Footer: React.FC = () => {
               The undisputed leading trade journal for the building and construction industries of Saudi Arabia and the Gulf states. Delivering authoritative news for over 40 years.
             </p>
             <div className="flex gap-4">
-               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-gc-red transition-colors"><Facebook size={18} /></a>
-               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-gc-red transition-colors"><Twitter size={18} /></a>
-               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-gc-red transition-colors"><Linkedin size={18} /></a>
-               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-gc-red transition-colors"><Youtube size={18} /></a>
+               <a href="#" aria-label="Facebook" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-gc-red transition-colors"><Facebook size={18} /></a>
+               <a href="#" aria-label="Twitter" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-gc-red transition-colors"><Twitter size={18} /></a>
+               <a href="#" aria-label="LinkedIn" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-gc-red transition-colors"><Linkedin size={18} /></a>
+               <a href="#" aria-label="YouTube" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-gc-red transition-colors"><Youtube size={18} /></a>
             </div>
           </div>
 
