@@ -21,6 +21,9 @@ const FeaturedSection: React.FC = () => {
                   src={feature.imageUrl} 
                   alt={feature.title} 
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  loading="lazy"
+                  width="400"
+                  height="250"
                 />
                 <div className="absolute top-0 left-0">
                   <span className="bg-gc-red text-white px-3 py-1 text-[10px] font-bold uppercase tracking-wider">

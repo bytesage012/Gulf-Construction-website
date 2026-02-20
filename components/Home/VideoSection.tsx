@@ -40,7 +40,14 @@ const VideoSection: React.FC = () => {
                 className={`flex gap-3 group cursor-pointer p-2 rounded-sm transition-colors ${activeVideo.id === video.id ? 'bg-red-50 border-l-2 border-gc-red' : 'hover:bg-slate-50'}`}
               >
                 <div className="relative w-28 aspect-video bg-black flex-shrink-0 overflow-hidden rounded-sm">
-                  <img src={video.thumbnail} alt={video.title} className="w-full h-full object-cover opacity-90" />
+                  <img 
+                    src={video.thumbnail} 
+                    alt={video.title} 
+                    className="w-full h-full object-cover opacity-90" 
+                    loading="lazy"
+                    width="112"
+                    height="63"
+                  />
                   <div className="absolute inset-0 flex items-center justify-center">
                      <div className="w-6 h-6 rounded-full bg-black/60 flex items-center justify-center group-hover:bg-gc-red/80 transition-colors">
                         <Play size={10} className="fill-white text-white ml-0.5" />

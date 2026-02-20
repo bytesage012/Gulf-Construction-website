@@ -27,6 +27,9 @@ const LatestNews: React.FC = () => {
                       src={news.imageUrl} 
                       alt={news.title} 
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      loading="lazy"
+                      width="200"
+                      height="200"
                     />
                   </div>
                   <div className="flex-1">

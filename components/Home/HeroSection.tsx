@@ -57,6 +57,9 @@ const HeroSection: React.FC = () => {
                       src={article.imageUrl} 
                       alt={article.title} 
                       className="w-full h-full object-cover opacity-70 transition-transform duration-500 group-hover:scale-110 group-hover:opacity-50"
+                      loading="lazy"
+                      width="400"
+                      height="300"
                     />
                  </motion.div>
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent pointer-events-none"></div>
