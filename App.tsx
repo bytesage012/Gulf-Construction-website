@@ -1,5 +1,6 @@
 import React, { Suspense, lazy } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 import ScrollToTop from './components/ScrollToTop';
@@ -21,6 +22,7 @@ const CaseStudyPage = lazy(() => import('./components/Pages/CaseStudyPage'));
 const App: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col font-sans bg-white overflow-x-hidden">
+      <Analytics />
       <ScrollProgress />
       <ScrollToTop />
       <Header />
